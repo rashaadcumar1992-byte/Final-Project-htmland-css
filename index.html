@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dalxiis Soomaaliya — Hotel & Safar Booking</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="logo"><i class="fa-solid fa-suitcase-rolling"></i> Dalxiis Soomaaliya</div>
+      <nav class="main-nav">
+        <a href="#home">Bogga Hore</a>
+        <a href="#destinations">Goobaha Dalxiiska</a>
+        <a href="#rooms">Qolalka Hoteelada</a>
+        <a href="#amenities">Adeegyada</a>
+        <a href="#contact" class="btn small">Nala Soo Xiriir</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="overlay"></div>
+    <div class="container hero-inner">
+      <h1>Dalxiis & Hoy Raaxo Leh</h1>
+      <p>Raadi hoteello, xeebaha iyo goobaha ugu quruxda badan Soomaaliya.</p>
+
+      <form class="booking-bar" action="#" method="get">
+        <div class="field">
+          <label for="where"><i class="fa-solid fa-location-dot"></i> Meesha</label>
+          <input type="text" id="where" name="where" placeholder="Tusaale: Xeebta Liido, Muqdisho" required />
+        </div>
+        <div class="field">
+          <label for="checkin"><i class="fa-solid fa-calendar-days"></i> Soo galid</label>
+          <input type="date" id="checkin" name="checkin" required />
+        </div>
+        <div class="field">
+          <label for="checkout"><i class="fa-solid fa-calendar-check"></i> Bixid</label>
+          <input type="date" id="checkout" name="checkout" required />
+        </div>
+        <div class="field">
+          <label for="guests"><i class="fa-solid fa-user-group"></i> Martida</label>
+          <select id="guests" name="guests" required>
+            <option value="" disabled selected>Dooro</option>
+            <option>1 qof</option>
+            <option>2 qof</option>
+            <option>3 qof</option>
+            <option>4+ qof</option>
+          </select>
+        </div>
+        <button class="btn" type="submit"><i class="fa-solid fa-magnifying-glass"></i> Raadi</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS -->
+  <section id="destinations" class="destinations">
+    <div class="container">
+      <h2>Goobaha Dalxiiska ee Soomaaliya</h2>
+      <p class="sub">Xeebaha, buuraha iyo taariikhda dabiiciga ah ee dalka Soomaaliyeed.</p>
+
+      <div class="grid">
+        <a href="#" class="card dest">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=80" alt="">
+          <div class="badge">Xeeb</div>
+          <h3>Xeebta Liido — Muqdisho</h3>
+        </a>
+
+        <a href="#" class="card dest">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" alt="">
+          <div class="badge">Farshaxan Dhagax</div>
+          <h3>Laas Geel — Hargeysa</h3>
+        </a>
+
+        <a href="#" class="card dest">
+          <img src="https://i.pinimg.com/1200x/f0/3f/4c/f03f4c5f6598e11dd05a7dd8f9f3ebf1.jpg" alt="">       
+            <div class="badge">Xeeb</div>
+          <h3>Berbera — Harageysa</h3>
+        </a>
+
+        <a href="#" class="card dest">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80" alt="">
+          <div class="badge">Buur</div>
+          <h3>Cal Madow — Puntland</h3>
+        </a>
+
+        <a href="#" class="card dest">
+          <img src="https://i.pinimg.com/1200x/34/58/33/34583352c282bbf4697ba6b5b5da83cd.jpg" alt="">          <div class="badge">Xeeb</div>
+          <h3>Kismaayo — Jubaland</h3>
+        </a>
+
+        <a href="#" class="card dest">
+          <img src="https://i.pinimg.com/1200x/9d/cf/25/9dcf253a2ef97ded89203934b2e447c2.jpg" alt="">          <div class="badge">Taariikh</div>
+          <h3>Warshikh — somalia</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROOMS -->
+  <section id="rooms" class="rooms">
+    <div class="container">
+      <h2>Qolalka Hoteelada</h2>
+      <p class="sub">Raaxo, nadaafad iyo adeeg heer sare ah.</p>
+      <div class="grid">
+        <div class="card room">
+          <img src="https://i.pinimg.com/1200x/d4/6f/88/d46f88696e03fb649d98c09e1d1e0e6e.jpg" alt="">          <div class="room-body">
+            <h3>Qolka jiifka</h3>
+            <p>Sariir weyn • Balakoon • Quraac la socota</p>
+            <div class="price">$120<span>/habin subax</span></div>
+          </div>
+        </div>
+        <div class="card room">
+          <img src="https://i.pinimg.com/1200x/12/12/3b/12123b0c7cc45ecdaef2d0d98a9e4399.jpg" alt="">          <div class="room-body">
+            <h3>Qolka xeebta saaran</h3>
+            <p>Sariir dhexe • Muuqaal magaalada • Check-out daahay</p>
+            <div class="price">$95<span>/malintii</span></div>
+          </div>
+        </div>
+        <div class="card room">
+          <img src="https://i.pinimg.com/1200x/8c/13/59/8c13590b574d3773b9e95f8f6347a6e8.jpg" alt="">          <div class="room-body">
+            <h3>qolka wadahadalka</h3>
+            <p>2 qol • Jikada • Barkad</p>
+            <div class="price">$180<span>/malin habin</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AMENITIES -->
+  <section id="amenities" class="amenities">
+    <div class="container strip">
+      <div class="item"><i class="fa-solid fa-wifi"></i> Internet Bilaash ah</div>
+      <div class="item"><i class="fa-solid fa-mug-hot"></i> Quraac Subaxnimo</div>
+      <div class="item"><i class="fa-solid fa-water-ladder"></i> Barkad lagu dabaasho</div>
+      <div class="item"><i class="fa-solid fa-shuttle-van"></i> Gaadiid Garoonka</div>
+      <div class="item"><i class="fa-solid fa-bolt"></i> Adeeg 24 Saac ah</div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <h2>Aragtida Martida</h2>
+      <div class="grid">
+        <div class="card quote">
+          <p>“Dalxiis fudud, qol nadiif ah iyo adeeg cajiib ah.”</p>
+          <h4>— Aamina H.</h4>
+        </div>
+        <div class="card quote">
+          <p>“Meel aad u qurux badan, reerkeyguna way ku raaxeysteen.”</p>
+          <h4>— Cabdullaahi M.</h4>
+        </div>
+        <div class="card quote">
+          <p>“Shaqaale wanaagsan iyo biyo qabow oo barkadda ah.”</p>
+          <h4>— Leyla A.</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container cta-box">
+      <h2>Ma diyaar baad u tahay safar?</h2>
+      <p>Qorshee dalxiiskaaga maanta oo ku raaxayso dalkaaga Soomaaliya.</p>
+      <a class="btn" href="#home">Dalxiis Billow</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3><i class="fa-solid fa-suitcase-rolling"></i> Dalxiis Soomaaliya</h3>
+        <p>Websayt casri ah oo kuu fududeynaya hoteelada iyo safarrada gudaha dalka.</p>
+      </div>
+      <div>
+        <h4>Xiriir</h4>
+        <p><i class="fa-solid fa-phone"></i> +252 61 900 8395</p>
+        <p><i class="fa-solid fa-envelope"></i> rashaadcumar@123.com</p>
+      </div>
+      <div>
+        <h4>Linkiyo Degdeg ah</h4>
+        <a href="#destinations">Goobaha Dalxiiska</a>
+        <a href="#rooms">Hoteelada</a>
+        <a href="#amenities">Adeegyada</a>
+      </div>
+    </div>
+    <p class="copy">© 2025 Dalxiis Soomaaliya. Dhammaan xuquuqdu way xifdiisan tahay.</p>
+  </footer>
+
+</body>
+</html>
